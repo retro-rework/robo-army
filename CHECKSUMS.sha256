@@ -1,0 +1,19 @@
+# Cartouche AES / MVS / AES / MVS cartridge
+980307ac14abffe1106fea93fe149cf0b3b03536b495edb33df6761e018080de  Robo Army (set 1).neo (.neo de reference refait depuis roboarmy.zip / reference .neo rebuilt from roboarmy.zip, non fourni / not provided)
+d11d1f07b72518f9b17e86d8ebdfd0a474cbe890b4c756a9cb3fb0c41123ada8  patches/Robo-Army-Retro-Rework-v1.0-AES-MVS.bps
+5ef2f5021d248147253c21cdbc7f724ae93a07062608ec4906e2ede6bf0678e8  Robo Army - Retro Rework v1.0.neo (resultat / result)
+# roboarmy.zip (MAME) : CRC32 des fichiers / file CRC32
+#   032-p1.p1  CD11CBD4
+#   032-s1.s1  AC0DAA1B
+#   032-m1.m1  35EC952D
+#   032-v1.v1  63791533
+#   032-v2.v2  EB95DE70
+#   032-c1.c1  97984C6C
+#   032-c2.c2  65773122
+#   032-c3.c3  40ADFCCD
+#   032-c4.c4  462571DE
+# Neo Geo CD
+796720002ffff669823ebf7d11dc836dacee274fb8964344cd4846ae9e57b9fe  Robo Army (Japan) (En,Ja) (Track 01).bin (Redump, CRC32 DC94360E, non fourni / not provided)
+d01160344ba818d5dc3db8af7d96c2b885ff7ff3f56864a1349d5f1f0ec4212e  patches/Robo-Army-Retro-Rework-v1.0-NeoGeoCD.bps
+fb90357bf8aed7e9c2ae54a611985d6f56a20283f19149e6d0aeecc0a4195508  Robo Army Retro Rework (Track 01).bin (resultat / result, CRC32 833824AA)
+d7078cd24d46eabcfcd18c9d2044491ed17f737d1edacaf87a1edb08c65c8aa6  patches/Robo Army Retro Rework.cue
