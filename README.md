@@ -9,7 +9,7 @@
 Avec **Retro Rework**, je revisite Robo Army (Neo Geo, SNK, 1991). Je mène ce projet personnel avec l'aide d'outils d'intelligence artificielle. Le jeu existe en deux versions : **cartouche AES / MVS** et **Neo Geo CD**. C'est le même jeu sur les deux supports.
 
 Ce que change cette version :
-- **des décors en parallaxe** dans les six niveaux, posés sur le décor d'origine, qui reste intact ;
+- **des décors en parallaxe** dans les six niveaux, créés à partir des décors d'origine ;
 - **des combats revus** : des ennemis plus résistants, des enchaînements de quatre coups, plus de recul, des ennemis qu'on peut toucher pendant leur réaction, et un mid-boss de la grotte plus coriace ;
 - **un coup de pied sur C**, avec un coup de pied avant en finisher (A, A, A, C) qui projette les ennemis en dominos et fait rouler les bidons ; les coups spéciaux POW passent sur A+B+C ;
 - **un sélecteur de niveau** : dans le menu en AES, sur l'écran titre en MVS ;
@@ -44,7 +44,7 @@ Les deux versions ont été testées dans MAME, et le CD gravé sur une Neo Geo 
 With **Retro Rework**, I revisit Robo Army (Neo Geo, SNK, 1991). This is a personal project, made with the help of artificial intelligence tools. The game comes in two versions: **AES / MVS cartridge** and **Neo Geo CD**. It is the same game on both.
 
 What this version changes:
-- **parallax backgrounds** in all six stages, laid over the original scenery, which stays intact;
+- **parallax backgrounds** in all six stages, built from the original backgrounds;
 - **reworked fights**: tougher enemies, four-hit chains, more knockback, enemies you can hit while they react, and a tougher cave mid-boss;
 - **a kick on C**, with a front kick finisher (A, A, A, C) that sends enemies flying like dominoes and rolls barrels; the POW special moves move to A+B+C;
 - **a stage select**: in the menu on AES, on the title screen on MVS;
