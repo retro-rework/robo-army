@@ -25,7 +25,7 @@ Ce que change cette version :
 | Version | Il vous faut | Vous obtenez | Pour |
 |---|---|---|---|
 | Cartouche AES / MVS | le jeu de ROM MAME `roboarmy.zip` (set 1) | un `.neo` et un dossier MAME | MiSTer (cœur Neo Geo), NeoSD sur console AES ou MVS, MAME |
-| Neo Geo CD | `Robo Army (Japan) (En,Ja) (Track 01).bin` de l'image Redump `.cue/.bin` | la piste 1 Retro Rework et son `.cue` | CD gravé pour Neo Geo CD, CDZ ou CDX, MiSTer, MAME |
+| Neo Geo CD | `Robo Army (Japan) (En,Ja) (Track 01).bin` de l'image Redump `.cue/.bin` | la piste 1 Retro Rework et son `.cue` | CD gravé pour Neo Geo CD ou CDZ, MiSTer, MAME |
 
 Chaque paquet contient un `Lisez-moi.txt` avec le mode d'emploi.
 
@@ -60,7 +60,7 @@ What this version changes:
 | Version | You need | You get | For |
 |---|---|---|---|
 | AES / MVS cartridge | the MAME ROM set `roboarmy.zip` (set 1) | a `.neo` and a MAME folder | MiSTer (Neo Geo core), NeoSD on an AES or MVS console, MAME |
-| Neo Geo CD | `Robo Army (Japan) (En,Ja) (Track 01).bin` from the Redump `.cue/.bin` image | the Retro Rework track 1 and its `.cue` | burned CD for a Neo Geo CD, CDZ or CDX, MiSTer, MAME |
+| Neo Geo CD | `Robo Army (Japan) (En,Ja) (Track 01).bin` from the Redump `.cue/.bin` image | the Retro Rework track 1 and its `.cue` | burned CD for a Neo Geo CD or CDZ, MiSTer, MAME |
 
 Each package holds a `Lisez-moi.txt` with instructions (French and English).
 
