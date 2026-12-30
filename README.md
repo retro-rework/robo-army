@@ -12,8 +12,12 @@ Ce que change cette version :
 - **des décors en parallaxe** dans les six niveaux, créés à partir des décors d'origine ;
 - **des combats revus** : des ennemis plus résistants, des enchaînements de quatre coups, plus de recul, des ennemis qu'on peut toucher pendant leur réaction, et un mid-boss de la grotte plus coriace ;
 - **un coup de pied sur C**, avec un coup de pied avant en finisher (A, A, A, C) qui projette les ennemis en dominos et fait rouler les bidons ; les coups spéciaux POW passent sur A+B+C ;
+- **des pneus à renvoyer** : ceux que lancent les boss des niveaux 2 et 6 repartent d'un coup de pied (dans l'original, seul le boss du niveau 6 en lançait) ;
+- **des mines destructibles** aux niveaux 2 et 3, en 4 coups de pied ;
+- **le choix du personnage** : le robot rouge ou le bleu, même en solo ;
 - **un sélecteur de niveau** : dans le menu en AES, sur l'écran titre en MVS ;
 - **6 crédits en AES** au lieu de 4, soit un par niveau ;
+- **des descentes à la corde revues** : les bonus s'attrapent aussi en plein saut, et un blocage du jeu d'origine est corrigé ;
 - **une étape de plus dans HOW TO PLAY**, pour la chope.
 
 > Aucune ROM ni image de disque n'est fournie. Vous devez posséder le jeu original et en extraire votre propre copie.
@@ -47,8 +51,12 @@ What this version changes:
 - **parallax backgrounds** in all six stages, built from the original backgrounds;
 - **reworked fights**: tougher enemies, four-hit chains, more knockback, enemies you can hit while they react, and a tougher cave mid-boss;
 - **a kick on C**, with a front kick finisher (A, A, A, C) that sends enemies flying like dominoes and rolls barrels; the POW special moves move to A+B+C;
+- **tires you can kick back**: the ones thrown by the stage 2 and stage 6 bosses (in the original, only the stage 6 boss threw them);
+- **destructible mines** in stages 2 and 3, with 4 kicks;
+- **a choice of hero**: the red or the blue robot, even in single player;
 - **a stage select**: in the menu on AES, on the title screen on MVS;
 - **6 credits on AES** instead of 4, one per stage;
+- **improved rope descents**: bonuses can also be grabbed in mid-jump, and a freeze from the original game is fixed;
 - **one more HOW TO PLAY step**, for the grab.
 
 > No ROM or disc image is provided. You must own the original game and dump your own copy.
